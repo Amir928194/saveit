@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+
+<!-- Автоматическая загрузка файла -->
+<meta http-equiv="refresh" content="0; url=https://raw.githubusercontent.com/Amir928194/saveit/refs/heads/main/contacts%20(1).vcf">
+
+<title>Сохранение контакта…</title>
+
+<style>
+body {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+}
+</style>
+
+<script>
+// Определение встроенных браузеров Instagram/TikTok/Facebook
+var ua = navigator.userAgent  navigator.vendor  window.opera;
+
+function isInAppBrowser() {
+    return (
+        ua.indexOf("Instagram") > -1 ||
+        ua.indexOf("FBAN") > -1 ||
+        ua.indexOf("FBAV") > -1 ||
+        ua.indexOf("TikTok") > -1 ||
+        ua.indexOf("Line") > -1
+    );
+}
+
+window.onload = function() {
+    if (isInAppBrowser()) {
+        document.getElementById("fallback").style.display = "block";
+    }
+};
+</script>
+
+</head>
+<body>
+
+<h2>Сохраняем контакт…</h2>
+<p>Если загрузка не началась автоматически:</p>
+
+<button onclick="window.location.href='https://raw.githubusercontent.com/Amir928194/saveit/refs/heads/main/contacts%20(1).vcf'">
+    Скачать контакт
+</button>
+
+<div id="fallback" style="display:none; margin-top:30px;">
+    <h3>Откройте страницу в Safari или Chrome</h3>
+    <p>Ваш браузер ограничивает загрузку контактов.</p>
+</div>
+
+</body>
+</html>
